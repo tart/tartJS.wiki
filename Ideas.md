@@ -1,7 +1,7 @@
 # Component Idea No:1
 
 Controller:
-```
+```js
 /**
  * This is a sample controller.
  *
@@ -23,7 +23,7 @@ sk.Example.prototype.foo = function() {
 ```
 
 Model:
-```
+```js
 /**
  * This is a sample model.
  *
@@ -50,7 +50,7 @@ sk.ExampleMode.prototype.fetch = function() {
 ```
 
 Template:
-```
+```js
 function render()  {
     return h('div', {
         style: {
